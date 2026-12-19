@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang='ar'>
+<head>
+    <meta charset='UTF-8'>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            direction: rtl;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header {
+            color: #2E86C1;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .greeting {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .message {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #2E86C1;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+            .btn:hover {
+                background-color: #1c5e8a;
+            }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <div class='container'>
+        <div class='header'>مرحباً بك في Poktco 👋</div>
+        <div class='greeting'> Welcome <strong>{{UserName}}</strong>،</div>
+        <div class='message'>
+            نورت عائلتنا! 🎉<br />
+            يسعدنا انضمامك إلى منصّة <strong>Poktco</strong> للتسوق الذكي — وجهتك الأولى للحصول على منتجات مميزة بأسعار تنافسية وخدمة توصيل سريعة لكل مناطق المملكة 🇸🇦
+            <br /><br />
+            قبل ما تبدأ رحلتك معنا، تأكد من تفعيل بريدك الإلكتروني بالضغط على الزر التالي:
+        </div>
+        <a href='{{ConfirmUrl}}' class='btn' style='color: #ffffff !important;'>تفعيل الحساب</a>
+        <div class='footer'>
+            لو ما كنت أنت اللي أنشأت الحساب، تجاهل الرسالة.<br />
+            شكراً لثقتك ❤️ <br />
+            <strong> Poktco team </strong>
+        </div>
+    </div>
+</body>
+</html>

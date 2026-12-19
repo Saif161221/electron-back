@@ -1,0 +1,6 @@
+@Poktco.Api_HostAddress = http://localhost:5298
+
+GET {{Poktco.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

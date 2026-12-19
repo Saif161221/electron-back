@@ -1,0 +1,40 @@
+namespace Poktco.Core.Enums
+{
+    public enum ChatIntentType
+    {
+        Greeting,
+        ProductSearch,
+        ProductDetails,
+        PriceQuery,
+        CategoryQuery,
+        BrandQuery,
+        DiscountQuery,
+        BestSelling,
+        NewArrivals,
+        StockCheck,
+        OrderStatus,
+        ShippingInfo,
+        ReturnPolicy,
+        RefundPolicy,
+        PaymentMethods,
+        StoreHours,
+        StoreContact,
+        StoreLocation,
+        SocialMedia,
+        Recommendation,
+        CartHelp,
+        FavoriteHelp,
+        CompareProducts,
+        HandoverToAdmin,
+        Unknown,
+        Farewell,
+        Help,
+        CouponInfo,
+        WarrantyInfo,
+        OrderCancellation,
+        InvoiceRequest,
+        GiftOptions,
+        BulkPurchase,
+        TechnicalSupport
+    }
+}

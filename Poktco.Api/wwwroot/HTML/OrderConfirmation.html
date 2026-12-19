@@ -1,0 +1,210 @@
+﻿<!--<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تم تأكيد طلبك - Poktco</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            direction: rtl;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header {
+            color: #27AE60;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        .details {
+            text-align: right;
+            font-size: 16px;
+            margin-top: 25px;
+        }
+
+            .details strong {
+                color: #2E86C1;
+            }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #777;
+        }
+
+        .thanks {
+            font-size: 18px;
+            color: #2E86C1;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">✅ تم تأكيد طلبك بنجاح</div>
+        <p>مرحباً <strong>{user.FirstName}</strong>،</p>
+        <p>نشكرك على التسوق معنا في <strong>Poktco</strong>!</p>
+
+        <div class="details">
+            <p><strong>رقم الطلب:</strong> {order.Id}</p>
+            <p><strong>تاريخ الطلب:</strong> {order.OrderDate:yyyy/MM/dd}</p>
+            <p><strong>الإجمالي:</strong> {order.TotalAmount} ريال</p>
+        </div>
+
+        <p class="thanks">📎 تم إرفاق إيصال الطلب بصيغة PDF في هذه الرسالة.</p>
+
+        <div class="footer">
+            لأي استفسارات، لا تتردد في التواصل معنا<br>
+            شكراً لثقتك ❤️<br>
+            <strong>فريق Poktco</strong>
+        </div>
+    </div>
+</body>
+</html>-->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تأكيد الطلب - Poktco</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            direction: rtl;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #007bff;
+            padding: 20px 30px;
+            color: #ffffff;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .body {
+            padding: 30px;
+            color: #333333;
+            font-size: 16px;
+        }
+
+            .body p {
+                margin: 12px 0;
+            }
+
+        .Welcome {
+            text-align: center;
+        }
+        .details {
+            margin-top: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            padding: 15px 20px;
+            font-size: 15px;
+            text-align : right;
+        }
+
+            .details p {
+                margin: 8px 0;
+            }
+
+            .details strong {
+                color: #007bff;
+            }
+
+        .cta-button {
+            margin-top: 30px;
+            display: inline-block;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .thanks {
+            margin-top: 25px;
+            font-size: 17px;
+            color: #007bff;
+            text-align : center;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding: 20px;
+            text-align: center;
+            background-color: #f0f0f0;
+            font-size: 14px;
+            color: #666;
+        }
+
+            .footer strong {
+                color: #007bff;
+            }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="header">✅ تم تأكيد طلبك</div>
+
+        <div class="body">
+            <p class="Welcome"><strong> Welcome {user.FirstName}</strong></p>
+            <p class="Welcome"><strong>شكرًا لاختيارك للتسوق معنا </strong></p>
+
+            <div class="details">
+                <p><strong>رقم الطلب:</strong> {order.Id}</p>
+                <p><strong>تاريخ الطلب:</strong> {order.OrderDate:yyyy/MM/dd}</p>
+                <p><strong>المجموع قبل الخصم:</strong> {order.SubTotalAmount} ريال</p>
+                <p><strong>قيمة الخصم:</strong> {order.Discount} ريال</p>
+                <p><strong>الإجمالي بعد الخصم:</strong> {order.TotalAmount} ريال</p>
+                <p><strong>الضريبة:</strong> {order.TaxAmount} ريال</p>
+                <p><strong>سعر التوصيل:</strong> {order.DeliveryPrice} ريال</p>
+                <p><strong>الإجمالي النهائي:</strong> {order.FinalPrice} ريال</p>
+            </div>
+
+
+
+            <p class="thanks">📋 هذه هي تفاصيل طلبك كما هو موضح أعلاه.</p>
+            <p class="thanks">إذا كنت ترغب في عرض الفاتورة أو تحميلها بصيغة PDF،</p>
+            <p class="thanks">يمكنك الدخول إلى <strong>حسابك الشخصي</strong>.</p>
+            <p class="thanks">ثم الانتقال إلى قسم <strong>طلباتي</strong>.</p>
+            <p class="thanks">بعدها افتح تفاصيل الطلب لتحميل الفاتورة مباشرة.</p>
+
+
+        </div>
+
+        <div class="footer">
+            لأي استفسارات، لا تتردد في التواصل معنا<br />
+            شكراً لثقتك ❤️<br />
+            <strong>Poktco team</strong>
+        </div>
+    </div>
+</body>
+</html>
